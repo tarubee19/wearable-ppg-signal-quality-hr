@@ -1,0 +1,6 @@
+# Colab ships numpy/scipy/pandas/sklearn/torch/matplotlib; only add what is missing.
+mat73
+neurokit2==0.3.0
+huggingface_hub
+pyarrow
+pytest
