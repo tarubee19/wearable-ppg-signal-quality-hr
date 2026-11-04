@@ -1,0 +1,4 @@
+estimator,full_MAE,retained_MAE_80target,realized_coverage,dMAE_mean,dMAE_ci_low,dMAE_ci_high,n_improved,wilcoxon_p,dAURC_vs_random,dAURC_ci_low,dAURC_ci_high
+Gradient boosting (primary classical),3.0342,2.3932,0.7526,-0.6411,-1.0491,-0.2935,19,0.0002613067626953125,-0.3331,-0.8511,0.2393
+"CNN, PPG only",2.6338,2.1238,0.7526,-0.51,-0.7286,-0.3175,20,1.9073486328125e-06,-0.3086,-0.6171,0.1425
+"Two-branch CNN, PPG + ACC",2.371,1.9198,0.7526,-0.4512,-0.6634,-0.2655,19,8.20159912109375e-05,-0.2333,-0.5421,0.2151

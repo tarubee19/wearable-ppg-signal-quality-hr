@@ -1,0 +1,2 @@
+comparison,mean,median,ci_low,ci_high,n_a_lower,wilcoxon_p,MAE_ppg,MAE_ppg_acc,relative_change_pct
+PPG+ACC − PPG (seed 0),-0.2628,-0.1836,-0.4475,-0.1231,19,6.29425048828125e-05,2.6338,2.371,-9.977978586073354
