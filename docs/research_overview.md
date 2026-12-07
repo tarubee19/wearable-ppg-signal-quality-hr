@@ -12,8 +12,8 @@
 - **H1:** a label-free composite SQI ranks window reliability in every participant.
 - **H3:** gating on that SQI cuts retained-window error by 19–21 % while keeping 75 % of windows.
 - **H2:** multimodal PPG + ACC fusion lowers person-level error for 19 of 20 people.
-- **H4:** testing on people the model has never seen raises the error estimate by 57 % relative to a random-window split, which hides that gap.
+- **H4:** testing on people the model has never seen raises the error from 1.94 to 3.03 bpm. Two ways to express the same gap: random-window evaluation *understated* the unseen-person error by 36 % ((3.03 − 1.94) / 3.03), while the unseen-person error is 57 % *higher* than the random-window error ((3.03 − 1.94) / 1.94). The first is the headline figure used elsewhere in this repository.
 
-**Scope.** Heart rate only, from the Multi-site PPG earring (20 participants). The original project codebase also contained a separate exploratory blood-pressure extension on PulseDB (registry items H5/H6). That extension is **not part of this repository** and none of its results are reported here.
+**Scope.** Heart rate only, from the Multi-site PPG earring (20 participants). No blood-pressure estimation is performed or claimed.
 
 **Relation to earlobe-cuff BP research.** The transferable methods are earlobe/optical signal processing, quality assessment under motion, sensor fusion, abstention, and participant-disjoint validation. Nothing here estimates BP.

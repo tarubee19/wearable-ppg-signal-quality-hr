@@ -1,6 +1,6 @@
 # Hypotheses, tests and verdicts
 
-The original registry with amendments and outcome records is in [`hypothesis_registry.md`](hypothesis_registry.md). That file is unedited; its H5/H6 rows belong to the separate BP extension, which is not included here.
+The original registry with amendments and outcome records is in [`hypothesis_registry.md`](hypothesis_registry.md). The original registration text is preserved there, with a current-status note at the top.
 
 | ID | Hypothesis | Pre-registered test | Supported if | Verdict |
 |---|---|---|---|---|

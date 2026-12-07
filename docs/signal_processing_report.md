@@ -27,7 +27,7 @@ Status: **implemented and unit-tested on synthetic signals with known ground tru
 | SQI-5 Motion | `acc_mag_mean/std`, `acc_dyn_rms`, `acc_motion_power` (= paper §4.3 definition), `acc_dom_freq_hz`, `acc_band_power_frac` | ACC units must be verified on real files (g vs counts) |
 | SQI-5b Cadence lock | `ppg_acc_freq_dist_hz`, `ppg_acc_coincident`, `acc_peak_conc` | **Added during the Batch 1 dry run** — see §3 |
 | SQI-6 Temperature | `temp_mean`, `temp_slope` | The windowed release probably has no temperature key (it is not among the merged keys in the official code); the feature returns NaN if absent. Not assumed to help |
-| Other | `skewness` (Elgendi; the SQI PulseDB uses), `ac_dc_ratio` (perfusion proxy) | |
+| Other | `skewness` (Elgendi), `ac_dc_ratio` (perfusion proxy) | |
 | Composite | `sqi_composite` = mean z-score of `snr_db`, `template_corr`, `ibi_plausible_frac`, `spec_conc` | Batch 1 uses dataset-wide z-stats **descriptively**. Batch 2 refits them on training subjects per fold |
 
 ## 3. Dry-run observation that changed the design (synthetic data — mechanism, not a finding)

@@ -14,7 +14,7 @@ SQI families (spec Phase 2):
                    xue_valid (CHI'25 validity criteria 1 & 2)
   5 Motion         see ``motion_features``
   6 Temperature    see ``temperature_features`` (secondary; only if channel present)
-Also: skewness (Elgendi 2016; used by PulseDB QC), perfusion-like amplitude (raw AC/DC).
+Also: skewness (Elgendi 2016), perfusion-like amplitude (raw AC/DC).
 """
 from __future__ import annotations
 

@@ -7,7 +7,7 @@
 - **Sign convention:**
   - H2 ΔMAE = MAE(PPG+ACC) − MAE(PPG), so negative values mean ACC helps; the CI −0.45 to −0.12 is on this scale.
   - The robustness tables report the improvement PPG − (PPG+ACC), which is positive when ACC helps.
-- **Multiplicity:** Holm correction over the five registered confirmatory tests of the original project, H1–H5. H5 belonged to the separate BP extension, so including it makes the H1–H4 Holm values slightly conservative.
+- **Multiplicity:** Holm correction. The archived p-values in `results/source/hypothesis_tests.json` were adjusted over five tests from the original analysis run, so they are slightly conservative for H1–H4 alone; re-running `analyze_hr.py` adjusts over the four hypotheses.
 
   | Test | Holm-adjusted p |
   |---|---|

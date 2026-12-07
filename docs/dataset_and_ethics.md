@@ -13,4 +13,4 @@
 | Watch | 904,541 | exploratory |
 | Necklace | 904,550 | exploratory |
 
-Further documentation of the windowed release (keys, sampling rates, caveats): [`dataset_inventory.md`](dataset_inventory.md) and [`data_dictionary.md`](data_dictionary.md). Section B of the inventory describes PulseDB, which belongs to the separate BP extension and is not used here.
+Further documentation of the windowed release (keys, sampling rates, caveats): [`dataset_inventory.md`](dataset_inventory.md) and [`data_dictionary.md`](data_dictionary.md).

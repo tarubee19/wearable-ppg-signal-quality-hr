@@ -378,7 +378,6 @@ def main(argv=None):
     ap.add_argument("--batch2", required=True)
     ap.add_argument("--cnn-dir", required=True)
     ap.add_argument("--out", required=True)
-    ap.add_argument("--bp-summary", default=None, help="bp_summary.json for Holm across H1-H5")
     a = ap.parse_args(argv)
     out = Path(a.out)
     (out).mkdir(parents=True, exist_ok=True)
@@ -437,10 +436,6 @@ def main(argv=None):
          "H2": res["H2"].get("cnn", {}).get("paired_dMAE_ppgacc_minus_ppg", {}).get("wilcoxon_p"),
          "H3": res["H3"].get("classical_primary_hist_gbr_resid", {}).get("dMAE_80cov_minus_full", {}).get("wilcoxon_p"),
          "H4": res["H4"].get("paired_dMAE_cv_minus_leak", {}).get("wilcoxon_p")}
-    if a.bp_summary and Path(a.bp_summary).exists():
-        h5 = json.loads(Path(a.bp_summary).read_text()).get("H5_primary", [])
-        h5 = [r for r in h5 if r.get("split_protocol") == "gss70_15_15"] or h5
-        p["H5"] = h5[0]["wilcoxon_p"] if h5 else None
     res["holm"] = holm({k: v for k, v in p.items() if v is not None})
     (out / "hypothesis_tests_hr.json").write_text(json.dumps(res, indent=1, default=lambda o: float(o) if isinstance(o, np.floating) else str(o)))
     figures(out, MT, ST, H1D, S, C, preds)
