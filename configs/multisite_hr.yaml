@@ -1,0 +1,17 @@
+# Multi-site PPG HR experiments (Batch 2). Values fixed BEFORE seeing results.
+dataset: multisite_ppg
+data_root: /content/drive/MyDrive/quality_aware_ppg/datasets/multisite_ppg/ppg_windowed_data
+primary_device: Earring
+devices: [Earring, Ring, Watch, Necklace]
+ppg_channel: ppg_green
+window: {length_s: 8, stride_s: 1, fs_hz: 100}
+split:
+  primary: {type: grouped_kfold, n_folds: 5, n_val_subjects: 3, seed: 0}
+  reproduction: {type: loso, n_val_subjects: 3, also_run_official_window_level_val: true}
+  leakage_sensitivity: {type: random_window, test_frac: 0.2, label: "LEAKAGE-SENSITIVITY ONLY"}
+dl_input: {target_len: 200, normalisation: per_window_zscore, bandpass: false}   # = official pipeline
+train: {loss: l1, optimizer: adam, lr: 5.0e-4, batch_size: 128, max_epochs: 20, patience: 5, seeds: [0, 1, 2]}
+motion_bins: {source: acc_dyn_rms, fit_on: training_subjects, quantiles: [0.333, 0.667]}
+sqi_groups: {source: sqi_composite, fit_on: training_subjects, quantiles: [0.333, 0.667]}
+selective_prediction: {coverages: [1.0, 0.9, 0.8, 0.7, 0.6], threshold_fit_on: validation_subjects}
+bootstrap: {n: 10000, unit: participant}

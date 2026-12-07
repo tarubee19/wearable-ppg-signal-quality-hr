@@ -1,0 +1,2 @@
+random_window_MAE,rw_ci,subject_wise_MAE,sw_ci,diff_mean,diff_ci_low,diff_ci_high,diff_n_a_higher,diff_wilcoxon_p,understatement_pct_of_subject_wise
+1.9381,1.61-2.37,3.0342,2.23-3.94,1.0961,0.4229,1.9269,19,3.814697265625e-06,36.124843451321595

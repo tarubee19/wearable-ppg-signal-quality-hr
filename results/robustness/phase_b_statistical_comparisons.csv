@@ -1,0 +1,57 @@
+hr_estimator,comparison,metric,coverage,mean_diff_bpm,median_diff_bpm,ci_low,ci_high,n_first_better,n_second_better,wilcoxon_p,p_holm_within_estimator
+classical_hist_gbr_resid_HR4,composite_sqi - peak_fft_agreement,AURC,,0.116,-0.0621,-0.1826,0.4918,16,4,0.21616744995117188,0.21616744995117188
+classical_hist_gbr_resid_HR4,composite_sqi - peak_fft_agreement,retained_MAE,0.9,-0.0507,-0.0234,-0.1292,0.0169,15,5,0.023950576782226562,0.07185173034667969
+classical_hist_gbr_resid_HR4,composite_sqi - peak_fft_agreement,retained_MAE,0.8,-0.1296,-0.0319,-0.2981,-0.0151,17,3,0.00485992431640625,0.02429962158203125
+classical_hist_gbr_resid_HR4,composite_sqi - peak_fft_agreement,retained_MAE,0.75,-0.1472,-0.0442,-0.3313,-0.021,19,1,0.0003948211669921875,0.0027637481689453125
+classical_hist_gbr_resid_HR4,composite_sqi - peak_fft_agreement,retained_MAE,0.7,-0.1609,-0.0436,-0.3565,-0.0195,18,2,0.0005855560302734375,0.003513336181640625
+classical_hist_gbr_resid_HR4,composite_sqi - peak_fft_agreement,retained_MAE,0.6,-0.1697,-0.0558,-0.3948,0.0097,17,3,0.009435653686523438,0.03774261474609375
+classical_hist_gbr_resid_HR4,composite_sqi - peak_fft_agreement,retained_MAE,0.5,-0.1501,-0.0816,-0.4052,0.0718,17,3,0.026641845703125,0.07185173034667969
+classical_hist_gbr_resid_HR4,hsnr - random,AURC (secondary),,-0.8393,-0.4663,-1.1993,-0.5263,20,0,1.9073486328125e-06,2.09808349609375e-05
+classical_hist_gbr_resid_HR4,hsnr - composite_sqi,AURC (secondary),,-0.5102,-0.0612,-1.0615,-0.104,19,1,0.0001678466796875,0.001678466796875
+classical_hist_gbr_resid_HR4,motion_only - random,AURC (secondary),,0.0163,-0.1942,-0.8818,1.0264,16,4,0.1230926513671875,0.3692779541015625
+classical_hist_gbr_resid_HR4,motion_only - composite_sqi,AURC (secondary),,0.3454,0.2082,-0.1955,0.9223,4,16,0.023950576782226562,0.16765403747558594
+classical_hist_gbr_resid_HR4,peak_fft_agreement - random,AURC (secondary),,-0.4451,-0.294,-0.8008,-0.1278,18,2,0.005580902099609375,0.044647216796875
+classical_hist_gbr_resid_HR4,peak_fft_agreement - composite_sqi,AURC (secondary),,-0.116,0.0621,-0.4918,0.1826,4,16,0.21616744995117188,0.40489959716796875
+classical_hist_gbr_resid_HR4,snr - random,AURC (secondary),,-0.0483,-0.2821,-0.7061,0.7695,17,3,0.05316925048828125,0.22027015686035156
+classical_hist_gbr_resid_HR4,snr - composite_sqi,AURC (secondary),,0.2808,0.0565,0.033,0.5927,1,19,0.0004825592041015625,0.0043430328369140625
+classical_hist_gbr_resid_HR4,template_corr - random,AURC (secondary),,-0.3887,-0.3199,-0.8786,0.1025,17,3,0.026641845703125,0.16765403747558594
+classical_hist_gbr_resid_HR4,template_corr - composite_sqi,AURC (secondary),,-0.0596,0.0861,-0.3165,0.1558,6,14,0.20244979858398438,0.40489959716796875
+classical_hist_gbr_resid_HR4,composite_sqi - random,AURC (secondary),,-0.3291,-0.3197,-0.8451,0.2371,16,4,0.04405403137207031,0.22027015686035156
+cnn_ppg_acc_seed0,composite_sqi - peak_fft_agreement,AURC,,0.1211,-0.0852,-0.1762,0.5064,16,4,0.20244979858398438,0.20244979858398438
+cnn_ppg_acc_seed0,composite_sqi - peak_fft_agreement,retained_MAE,0.9,-0.0618,-0.036,-0.1276,-0.0105,17,3,0.0019855499267578125,0.00794219970703125
+cnn_ppg_acc_seed0,composite_sqi - peak_fft_agreement,retained_MAE,0.8,-0.1062,-0.065,-0.2249,-0.0266,18,2,0.001209259033203125,0.006046295166015625
+cnn_ppg_acc_seed0,composite_sqi - peak_fft_agreement,retained_MAE,0.75,-0.116,-0.0715,-0.2444,-0.0328,18,2,0.0007076263427734375,0.0049533843994140625
+cnn_ppg_acc_seed0,composite_sqi - peak_fft_agreement,retained_MAE,0.7,-0.1214,-0.084,-0.2569,-0.0299,18,2,0.000850677490234375,0.00510406494140625
+cnn_ppg_acc_seed0,composite_sqi - peak_fft_agreement,retained_MAE,0.6,-0.1129,-0.0944,-0.2654,0.0007,17,3,0.012079238891601562,0.03623771667480469
+cnn_ppg_acc_seed0,composite_sqi - peak_fft_agreement,retained_MAE,0.5,-0.0858,-0.0981,-0.2644,0.0714,17,3,0.05316925048828125,0.1063385009765625
+cnn_ppg_acc_seed0,hsnr - random,AURC (secondary),,-0.6388,-0.5068,-0.8429,-0.4584,20,0,1.9073486328125e-06,2.09808349609375e-05
+cnn_ppg_acc_seed0,hsnr - composite_sqi,AURC (secondary),,-0.4088,-0.0644,-0.9519,-0.0735,18,2,1.9073486328125e-05,0.00019073486328125
+cnn_ppg_acc_seed0,motion_only - random,AURC (secondary),,0.0661,-0.1751,-0.4789,0.8082,16,4,0.039989471435546875,0.11996841430664062
+cnn_ppg_acc_seed0,motion_only - composite_sqi,AURC (secondary),,0.2961,0.1671,-0.1448,0.7768,4,16,0.029575347900390625,0.1183013916015625
+cnn_ppg_acc_seed0,peak_fft_agreement - random,AURC (secondary),,-0.3512,-0.2646,-0.5411,-0.1847,18,2,0.0003948211669921875,0.0035533905029296875
+cnn_ppg_acc_seed0,peak_fft_agreement - composite_sqi,AURC (secondary),,-0.1211,0.0852,-0.5064,0.1762,4,16,0.20244979858398438,0.40489959716796875
+cnn_ppg_acc_seed0,snr - random,AURC (secondary),,-0.071,-0.2575,-0.4836,0.6132,18,2,0.0019855499267578125,0.011913299560546875
+cnn_ppg_acc_seed0,snr - composite_sqi,AURC (secondary),,0.159,0.0469,-0.0383,0.4382,1,19,0.0005855560302734375,0.0046844482421875
+cnn_ppg_acc_seed0,template_corr - random,AURC (secondary),,-0.2844,-0.2895,-0.5606,0.0181,17,3,0.0042209625244140625,0.021104812622070312
+cnn_ppg_acc_seed0,template_corr - composite_sqi,AURC (secondary),,-0.0544,0.0764,-0.3298,0.1869,6,14,0.24548721313476562,0.40489959716796875
+cnn_ppg_acc_seed0,composite_sqi - random,AURC (secondary),,-0.23,-0.2927,-0.5386,0.2211,17,3,0.001209259033203125,0.008464813232421875
+fft_heuristic,composite_sqi - peak_fft_agreement,AURC,,0.1404,-0.0352,-0.0707,0.4865,14,6,0.10539817810058594,0.7377872467041016
+fft_heuristic,composite_sqi - peak_fft_agreement,retained_MAE,0.9,-0.0086,-0.0013,-0.0517,0.0262,10,10,0.7841262817382812,1.0
+fft_heuristic,composite_sqi - peak_fft_agreement,retained_MAE,0.8,-0.012,-0.0027,-0.0646,0.0473,10,10,0.5458755493164062,1.0
+fft_heuristic,composite_sqi - peak_fft_agreement,retained_MAE,0.75,-0.0057,-0.0138,-0.0561,0.0566,11,9,0.49800872802734375,1.0
+fft_heuristic,composite_sqi - peak_fft_agreement,retained_MAE,0.7,-0.0024,-0.0129,-0.0561,0.0684,11,9,0.34881019592285156,1.0
+fft_heuristic,composite_sqi - peak_fft_agreement,retained_MAE,0.6,0.0147,-0.0118,-0.0542,0.1092,12,8,0.49800872802734375,1.0
+fft_heuristic,composite_sqi - peak_fft_agreement,retained_MAE,0.5,0.0427,-0.0225,-0.0582,0.1749,12,8,0.3299827575683594,1.0
+fft_heuristic,hsnr - random,AURC (secondary),,-0.961,-0.7901,-1.2106,-0.7461,20,0,1.9073486328125e-06,2.47955322265625e-05
+fft_heuristic,hsnr - composite_sqi,AURC (secondary),,-0.3013,-0.0629,-0.7858,-0.0356,19,1,0.0004825592041015625,0.0043430328369140625
+fft_heuristic,learned_error_model - random,AURC (secondary),,-0.8835,-0.8156,-1.217,-0.5562,19,1,0.0003223419189453125,0.003223419189453125
+fft_heuristic,learned_error_model - composite_sqi,AURC (secondary),,-0.2238,-0.0815,-0.4733,-0.0729,19,1,0.000133514404296875,0.001468658447265625
+fft_heuristic,motion_only - random,AURC (secondary),,-0.2466,-0.3552,-0.7431,0.5114,19,1,0.0007076263427734375,0.0049533843994140625
+fft_heuristic,motion_only - composite_sqi,AURC (secondary),,0.4131,0.3262,0.1095,0.7336,3,17,0.0019855499267578125,0.0059566497802734375
+fft_heuristic,peak_fft_agreement - random,AURC (secondary),,-0.8001,-0.6878,-1.0828,-0.5404,19,1,6.29425048828125e-05,0.00075531005859375
+fft_heuristic,peak_fft_agreement - composite_sqi,AURC (secondary),,-0.1404,0.0352,-0.4865,0.0707,6,14,0.10539817810058594,0.10539817810058594
+fft_heuristic,snr - random,AURC (secondary),,-0.5201,-0.671,-1.0468,0.2716,19,1,0.0007076263427734375,0.0049533843994140625
+fft_heuristic,snr - composite_sqi,AURC (secondary),,0.1396,0.0452,-0.0645,0.4236,1,19,0.0005855560302734375,0.0046844482421875
+fft_heuristic,template_corr - random,AURC (secondary),,-0.6202,-0.5787,-0.9818,-0.2349,18,2,0.0007076263427734375,0.0049533843994140625
+fft_heuristic,template_corr - composite_sqi,AURC (secondary),,0.0395,0.1216,-0.1554,0.1642,5,15,0.006389617919921875,0.01277923583984375
+fft_heuristic,composite_sqi - random,AURC (secondary),,-0.6597,-0.6439,-1.0918,-0.1107,19,1,0.0007076263427734375,0.0049533843994140625

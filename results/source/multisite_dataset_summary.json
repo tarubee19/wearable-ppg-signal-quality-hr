@@ -1,0 +1,525 @@
+{
+ "generated": "2026-12-04T16:57:13",
+ "SYNTHETIC_DATA": false,
+ "data_root": "/content/data/multisite_ppg/ppg_windowed_data",
+ "devices": [
+  "Earring",
+  "Ring",
+  "Watch",
+  "Necklace"
+ ],
+ "n_participants": 20,
+ "participants": [
+  "P1",
+  "P2",
+  "P3",
+  "P4",
+  "P5",
+  "P6",
+  "P7",
+  "P8",
+  "P9",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20"
+ ],
+ "windows_valid_by_device": {
+  "Earring": 692577,
+  "Necklace": 904550,
+  "Ring": 774046,
+  "Watch": 904541
+ },
+ "windows_valid_by_participant_device": {
+  "P1/Earring": 34684,
+  "P1/Ring": 28665,
+  "P1/Watch": 34034,
+  "P1/Necklace": 30135,
+  "P2/Earring": 62721,
+  "P2/Ring": 61431,
+  "P2/Watch": 66640,
+  "P2/Necklace": 58518,
+  "P3/Earring": 110045,
+  "P3/Ring": 129994,
+  "P3/Watch": 136870,
+  "P3/Necklace": 146637,
+  "P4/Earring": 48934,
+  "P4/Ring": 49417,
+  "P4/Watch": 59302,
+  "P4/Necklace": 63851,
+  "P5/Earring": 9777,
+  "P5/Ring": 16244,
+  "P5/Watch": 19163,
+  "P5/Necklace": 21770,
+  "P6/Earring": 53041,
+  "P6/Ring": 67691,
+  "P6/Watch": 85305,
+  "P6/Necklace": 89447,
+  "P7/Earring": 25668,
+  "P7/Ring": 25466,
+  "P7/Watch": 30778,
+  "P7/Necklace": 35074,
+  "P8/Earring": 22954,
+  "P8/Ring": 49857,
+  "P8/Watch": 52358,
+  "P8/Necklace": 50098,
+  "P9/Earring": 48015,
+  "P9/Ring": 45446,
+  "P9/Watch": 49991,
+  "P9/Necklace": 57356,
+  "P10/Earring": 31328,
+  "P10/Ring": 23340,
+  "P10/Watch": 35698,
+  "P10/Necklace": 32719,
+  "P11/Earring": 9689,
+  "P11/Ring": 12882,
+  "P11/Watch": 15220,
+  "P11/Necklace": 18617,
+  "P12/Earring": 35239,
+  "P12/Ring": 24359,
+  "P12/Watch": 37493,
+  "P12/Necklace": 19860,
+  "P13/Earring": 15800,
+  "P13/Ring": 18691,
+  "P13/Watch": 23337,
+  "P13/Necklace": 24576,
+  "P14/Earring": 14579,
+  "P14/Ring": 24245,
+  "P14/Watch": 28698,
+  "P14/Necklace": 27004,
+  "P15/Earring": 31471,
+  "P15/Ring": 36444,
+  "P15/Watch": 40676,
+  "P15/Necklace": 41604,
+  "P16/Earring": 12460,
+  "P16/Ring": 17649,
+  "P16/Watch": 18520,
+  "P16/Necklace": 18218,
+  "P17/Earring": 22104,
+  "P17/Ring": 45985,
+  "P17/Watch": 51297,
+  "P17/Necklace": 45318,
+  "P18/Earring": 46665,
+  "P18/Ring": 58866,
+  "P18/Watch": 61036,
+  "P18/Necklace": 65082,
+  "P19/Earring": 32627,
+  "P19/Ring": 24852,
+  "P19/Watch": 34928,
+  "P19/Necklace": 35520,
+  "P20/Earring": 24776,
+  "P20/Ring": 12522,
+  "P20/Watch": 23197,
+  "P20/Necklace": 23146
+ },
+ "hours_valid_by_device": {
+  "Earring": 192.38,
+  "Necklace": 251.26,
+  "Ring": 215.01,
+  "Watch": 251.26
+ },
+ "paper_expected_windows": {
+  "Earring": 692577,
+  "Ring": 774046,
+  "Watch": 904541,
+  "Necklace": 904550
+ },
+ "sample_rates_hz": {
+  "Earring": [
+   100.0
+  ],
+  "Necklace": [
+   100.0
+  ],
+  "Ring": [
+   100.0
+  ],
+  "Watch": [
+   100.0
+  ]
+ },
+ "keys_present": {
+  "P1/Earring": [
+   "accel_x",
+   "accel_y",
+   "accel_z",
+   "ecg_valid_len",
+   "hr_gt",
+   "n_peaks",
+   "ppg_green",
+   "ppg_ir",
+   "t0_ms",
+   "t1_ms"
+  ],
+  "P1/Ring": [
+   "accel_x",
+   "accel_y",
+   "accel_z",
+   "ecg_valid_len",
+   "hr_gt",
+   "n_peaks",
+   "ppg_green",
+   "ppg_ir",
+   "t0_ms",
+   "t1_ms"
+  ],
+  "P1/Watch": [
+   "accel_x",
+   "accel_y",
+   "accel_z",
+   "ecg_valid_len",
+   "hr_gt",
+   "n_peaks",
+   "ppg_green",
+   "ppg_ir",
+   "t0_ms",
+   "t1_ms"
+  ],
+  "P1/Necklace": [
+   "accel_x",
+   "accel_y",
+   "accel_z",
+   "ecg_valid_len",
+   "hr_gt",
+   "n_peaks",
+   "ppg_green",
+   "ppg_ir",
+   "t0_ms",
+   "t1_ms"
+  ]
+ },
+ "exclusions_total": {},
+ "integrity_failures": [
+  {
+   "check": "window_duration_8000ms",
+   "scope": "P2/Earring",
+   "detail": "median=7992.0"
+  }
+ ],
+ "integrity_pass_rate": 0.9991071428571429,
+ "stride_used_for_features": {
+  "Earring": 1,
+  "Ring": 8,
+  "Watch": 8,
+  "Necklace": 8
+ },
+ "hr_ref_distribution": {
+  "Earring": {
+   "count": 692577.0,
+   "mean": 83.05,
+   "std": 15.82,
+   "min": 40.0,
+   "5%": 60.0,
+   "25%": 72.9,
+   "50%": 81.68,
+   "75%": 91.23,
+   "95%": 109.86,
+   "max": 179.31
+  },
+  "Necklace": {
+   "count": 113078.0,
+   "mean": 84.72,
+   "std": 16.5,
+   "min": 40.31,
+   "5%": 60.47,
+   "25%": 74.29,
+   "50%": 82.98,
+   "75%": 92.86,
+   "95%": 113.04,
+   "max": 179.31
+  },
+  "Ring": {
+   "count": 96768.0,
+   "mean": 84.18,
+   "std": 16.35,
+   "min": 40.62,
+   "5%": 60.0,
+   "25%": 73.58,
+   "50%": 82.98,
+   "75%": 92.86,
+   "95%": 113.04,
+   "max": 179.31
+  },
+  "Watch": {
+   "count": 113077.0,
+   "mean": 85.25,
+   "std": 17.1,
+   "min": 41.38,
+   "5%": 60.94,
+   "25%": 74.29,
+   "50%": 83.42,
+   "75%": 93.98,
+   "95%": 116.42,
+   "max": 179.31
+  }
+ },
+ "sqi_distribution": {
+  "Earring": {
+   "snr_db": 12.589,
+   "template_corr": 0.994,
+   "spec_conc": 0.858,
+   "spec_entropy": 0.667,
+   "sqi_composite": 0.487
+  },
+  "Necklace": {
+   "snr_db": 8.006,
+   "template_corr": 0.854,
+   "spec_conc": 0.413,
+   "spec_entropy": 0.853,
+   "sqi_composite": -1.076
+  },
+  "Ring": {
+   "snr_db": 9.773,
+   "template_corr": 0.937,
+   "spec_conc": 0.564,
+   "spec_entropy": 0.81,
+   "sqi_composite": -0.421
+  },
+  "Watch": {
+   "snr_db": 8.264,
+   "template_corr": 0.878,
+   "spec_conc": 0.439,
+   "spec_entropy": 0.847,
+   "sqi_composite": -0.959
+  }
+ },
+ "acc_dyn_rms_distribution": {
+  "Earring": {
+   "count": 692577.0,
+   "mean": 0.8022,
+   "std": 0.9232,
+   "min": 0.0042,
+   "50%": 0.4139,
+   "90%": 2.1064,
+   "99%": 3.9195,
+   "max": 9.7117
+  },
+  "Necklace": {
+   "count": 113078.0,
+   "mean": 0.659,
+   "std": 0.8891,
+   "min": 0.0044,
+   "50%": 0.2828,
+   "90%": 1.8004,
+   "99%": 3.9842,
+   "max": 10.2948
+  },
+  "Ring": {
+   "count": 96768.0,
+   "mean": 2.3914,
+   "std": 2.6308,
+   "min": 0.0044,
+   "50%": 1.3096,
+   "90%": 6.5537,
+   "99%": 10.0323,
+   "max": 19.2582
+  },
+  "Watch": {
+   "count": 113077.0,
+   "mean": 1.8038,
+   "std": 2.2979,
+   "min": 0.0045,
+   "50%": 0.6883,
+   "90%": 5.4475,
+   "99%": 8.8239,
+   "max": 18.4572
+  }
+ },
+ "sqi_reference_stats_descriptive": {
+  "snr_db": [
+   11.235504023608373,
+   2.678356215424396
+  ],
+  "template_corr": [
+   0.949887416590384,
+   0.07745148160940281
+  ],
+  "ibi_plausible_frac": [
+   0.9687300206495734,
+   0.1303578228994811
+  ],
+  "spec_conc": [
+   0.7167279366335304,
+   0.21125601640205965
+  ]
+ },
+ "heuristic_baselines": [
+  {
+   "device": "Earring",
+   "method": "fft",
+   "subject_MAE_mean": 2.669,
+   "subject_MAE_sd": 1.292,
+   "subject_MAE_median": 2.249,
+   "ci95_low": 2.165,
+   "ci95_high": 3.258,
+   "n_subjects": 20,
+   "pooled_MAE": 2.795,
+   "pooled_RMSE": 8.563,
+   "pearson_r": 0.855,
+   "failure_frac": 0.0
+  },
+  {
+   "device": "Earring",
+   "method": "peaks",
+   "subject_MAE_mean": 2.6,
+   "subject_MAE_sd": 1.342,
+   "subject_MAE_median": 2.159,
+   "ci95_low": 2.077,
+   "ci95_high": 3.22,
+   "n_subjects": 20,
+   "pooled_MAE": 2.732,
+   "pooled_RMSE": 8.004,
+   "pearson_r": 0.869,
+   "failure_frac": 0.001
+  },
+  {
+   "device": "Necklace",
+   "method": "fft",
+   "subject_MAE_mean": 22.355,
+   "subject_MAE_sd": 3.867,
+   "subject_MAE_median": 22.241,
+   "ci95_low": 20.71,
+   "ci95_high": 24.018,
+   "n_subjects": 20,
+   "pooled_MAE": 22.331,
+   "pooled_RMSE": 30.561,
+   "pearson_r": 0.115,
+   "failure_frac": 0.001
+  },
+  {
+   "device": "Necklace",
+   "method": "peaks",
+   "subject_MAE_mean": 20.203,
+   "subject_MAE_sd": 3.1,
+   "subject_MAE_median": 20.223,
+   "ci95_low": 18.871,
+   "ci95_high": 21.517,
+   "n_subjects": 20,
+   "pooled_MAE": 20.21,
+   "pooled_RMSE": 27.637,
+   "pearson_r": 0.123,
+   "failure_frac": 0.066
+  },
+  {
+   "device": "Ring",
+   "method": "fft",
+   "subject_MAE_mean": 11.941,
+   "subject_MAE_sd": 2.968,
+   "subject_MAE_median": 12.155,
+   "ci95_low": 10.673,
+   "ci95_high": 13.223,
+   "n_subjects": 20,
+   "pooled_MAE": 12.3,
+   "pooled_RMSE": 21.982,
+   "pearson_r": 0.318,
+   "failure_frac": 0.0
+  },
+  {
+   "device": "Ring",
+   "method": "peaks",
+   "subject_MAE_mean": 11.04,
+   "subject_MAE_sd": 2.651,
+   "subject_MAE_median": 11.646,
+   "ci95_low": 9.888,
+   "ci95_high": 12.173,
+   "n_subjects": 20,
+   "pooled_MAE": 11.292,
+   "pooled_RMSE": 20.096,
+   "pearson_r": 0.352,
+   "failure_frac": 0.037
+  },
+  {
+   "device": "Watch",
+   "method": "fft",
+   "subject_MAE_mean": 19.208,
+   "subject_MAE_sd": 4.177,
+   "subject_MAE_median": 19.27,
+   "ci95_low": 17.435,
+   "ci95_high": 21.024,
+   "n_subjects": 20,
+   "pooled_MAE": 18.973,
+   "pooled_RMSE": 27.738,
+   "pearson_r": 0.16,
+   "failure_frac": 0.0
+  },
+  {
+   "device": "Watch",
+   "method": "peaks",
+   "subject_MAE_mean": 17.088,
+   "subject_MAE_sd": 3.152,
+   "subject_MAE_median": 17.035,
+   "ci95_low": 15.735,
+   "ci95_high": 18.456,
+   "n_subjects": 20,
+   "pooled_MAE": 16.877,
+   "pooled_RMSE": 25.123,
+   "pearson_r": 0.18,
+   "failure_frac": 0.067
+  }
+ ],
+ "median_subject_spearman_sqi_vs_fft_error": {
+  "Earring": {
+   "acc_dyn_rms": 0.137,
+   "ibi_cv": 0.309,
+   "ppg_acc_freq_dist_hz": 0.065,
+   "snr_db": -0.23,
+   "spec_conc": -0.322,
+   "spec_entropy": 0.315,
+   "sqi_composite": -0.286,
+   "template_corr": -0.175
+  },
+  "Necklace": {
+   "acc_dyn_rms": 0.319,
+   "ibi_cv": 0.194,
+   "ppg_acc_freq_dist_hz": 0.116,
+   "snr_db": -0.334,
+   "spec_conc": -0.353,
+   "spec_entropy": 0.296,
+   "sqi_composite": -0.391,
+   "template_corr": -0.273
+  },
+  "Ring": {
+   "acc_dyn_rms": 0.447,
+   "ibi_cv": 0.497,
+   "ppg_acc_freq_dist_hz": -0.086,
+   "snr_db": -0.567,
+   "spec_conc": -0.582,
+   "spec_entropy": 0.573,
+   "sqi_composite": -0.618,
+   "template_corr": -0.571
+  },
+  "Watch": {
+   "acc_dyn_rms": 0.465,
+   "ibi_cv": 0.336,
+   "ppg_acc_freq_dist_hz": -0.082,
+   "snr_db": -0.446,
+   "spec_conc": -0.464,
+   "spec_entropy": 0.433,
+   "sqi_composite": -0.49,
+   "template_corr": -0.383
+  }
+ },
+ "environment": {
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "packages": {
+   "numpy": "2.4.6",
+   "scipy": "1.16.3",
+   "pandas": "2.2.3",
+   "sklearn": "1.6.1",
+   "torch": "2.14.1+cpu",
+   "matplotlib": "3.10.0",
+   "h5py": "3.14.0",
+   "mat73": "unavailable (AttributeError)",
+   "pyarrow": "23.0.1"
+  },
+  "timestamp": "2026-12-04T16:57:14"
+ }
+}

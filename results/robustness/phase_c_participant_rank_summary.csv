@@ -1,0 +1,13 @@
+seed,confidence,mean_rank,n_participants_rank1
+0,composite_sqi,2.25,2
+0,hsnr,1.15,17
+0,peak_fft_agreement,2.85,1
+0,random,3.75,0
+1,composite_sqi,2.3,1
+1,hsnr,1.1,18
+1,peak_fft_agreement,2.85,1
+1,random,3.75,0
+2,composite_sqi,2.3,0
+2,hsnr,1.05,19
+2,peak_fft_agreement,2.85,1
+2,random,3.8,0

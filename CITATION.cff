@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it and the Multi-site PPG dataset."
+title: "Reliability-Aware Heart-Rate Estimation from Wearable Earlobe PPG"
+authors:
+  - alias: tarubee19
+version: "1.0.0"
+date-released: "2026-12-07"
+license: MIT
+repository-code: "https://github.com/tarubee19/wearable-ppg-signal-quality-hr"
+references:
+  - type: article
+    title: "Multi-site PPG: An In-the-Wild Physiological Dataset from Emerging Multi-site Wearables"
+    authors:
+      - family-names: Shao
+        given-names: J.
+      - family-names: Xue
+        given-names: Q.
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2605.17859"

@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+*.npz
+*.npy
+*.mat
+*.h5
+*.parquet
+*.pt
+*.ckpt
+data/
+.venv/
+.env

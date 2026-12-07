@@ -1,0 +1,16 @@
+# Verified in authoring env 2026-12-04 (Python 3.13). Colab: see requirements-colab.txt
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+scikit-learn==1.9.1
+matplotlib==3.11.2
+torch==2.15.0
+h5py==3.16.0
+mat73==0.65
+pyarrow==26.0.1
+neurokit2==0.3.0
+tqdm==4.70.1
+PyYAML==6.0.3
+pytest==9.1.1
+huggingface_hub==2.5.0
+nbformat==5.11.1
