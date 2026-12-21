@@ -22,7 +22,7 @@ Together, these results show a reliability-aware estimation strategy: estimate, 
 
 Wearable optical sensing at the earlobe is attractive: the site is well perfused, mechanically stable and socially acceptable. Real-world PPG is still corrupted by motion, poor contact and ambient light. A useful wearable therefore needs more than an estimator. It needs to know when its estimate is reliable, to use complementary sensors to stay accurate during motion, and to be evaluated in a way that predicts performance for a new user.
 
-This study asks these questions for heart rate on an earring PPG device. Heart rate has a dense, objective reference (chest ECG) in public earlobe data. The methods carry over to other PPG-derived physiological estimates, including the reliability layer of earlobe-based BP research, but **this study estimates heart rate only**.
+This study asks these questions for heart rate on an earring PPG device. Heart rate has a dense, objective reference (chest ECG) in public earlobe data. **This study estimates heart rate only**.
 
 **Related work (sources opened):**
 - **Multi-site PPG** (Shao et al., 2026, arXiv:2605.17859): the in-the-wild dataset used here, with earring, ring, watch and necklace PPG plus an ECG reference. It reports earring HR MAE of about 2.3–2.4 bpm for deep models.
@@ -136,7 +136,7 @@ Robustness (Phases B/C):
 - **Setup:** the same primary classical model, trained and tested two ways.
 - **Random-window split:** windows of each person end up in both train and test, often seconds apart and overlapping. Error was 1.94 bpm (CI 1.61–2.37).
 - **Participant-disjoint CV:** 3.03 bpm (CI 2.23–3.94).
-- **Difference:** +1.10 bpm (CI 0.42–1.93); 19/20 participants had higher error under honest evaluation; p = 3.8 × 10⁻⁶ (Holm 1.5 × 10⁻⁵).
+- **Difference:** +1.10 bpm (CI 0.42–1.93); 19/20 participants had higher error under participant-independent evaluation; p = 3.8 × 10⁻⁶ (Holm 1.5 × 10⁻⁵).
 - **Size of the gap:** random-window evaluation understated error by 36 % of the true unseen-person error. The gap is concentrated in a few participants whose signals differ from everyone else's (P16 1.79 → 7.06 bpm; P18 1.43 → 5.83; P2 2.16 → 5.08).
 
 *Interpretation:* participant-specific signal characteristics leak across a random split. Only participant-disjoint evaluation measures generalisation to a new wearer. This is a split comparison for one dataset and one model, not a universal leakage constant (Figure `figures/h4/h4_evaluation_protocol.png`).
@@ -151,9 +151,9 @@ The results support a reliability-aware view of wearable physiological estimatio
 1. **Quality as a trust signal (H1).** Label-free signal quality tracks error within every person, so a device can attach a trust score to each estimate.
 2. **Reject before you report (H3).** Gating on that score reduces the error of what is reported by about 20 % at 75 % coverage. Rejection improved accuracy more than any single model change did.
 3. **Fusion (H2).** Multimodal fusion adds a further, smaller and seed-dependent improvement.
-4. **Honest evaluation (H4).** All of this must be validated on unseen people, because random-window evaluation would have reported 36 % less error.
+4. **Participant-independent evaluation (H4).** All of this must be validated on unseen people, because random-window evaluation would have reported 36 % less error.
 
-For any earlobe PPG system, including pressure-controlled earlobe sensing, the transferable lessons are three. Build a quality layer next to the estimator. Make abstention part of the output. Evaluate on participants the model has never seen.
+In this study, three practices follow from the results: a quality layer alongside the estimator, abstention as part of the output, and evaluation on participants the model has never seen.
 
 ## 6. Limitations
 

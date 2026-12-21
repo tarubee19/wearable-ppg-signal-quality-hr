@@ -1,6 +1,6 @@
 # Research overview
 
-**Question.** How can heart-rate estimates from wearable earlobe PPG be made *reliable* — and how do we measure that honestly?
+**Question.** How can heart-rate estimates from wearable earlobe PPG be made *reliable* — and how does the evaluation protocol affect the measured error?
 
 **Four pre-registered hypotheses** (2026-11-02, before any model was run on real data; [`hypothesis_registry.md`](hypothesis_registry.md)):
 1. **H1:** signal quality predicts estimation error.
@@ -16,4 +16,3 @@
 
 **Scope.** Heart rate only, from the Multi-site PPG earring (20 participants). No blood-pressure estimation is performed or claimed.
 
-**Relation to earlobe-cuff BP research.** The transferable methods are earlobe/optical signal processing, quality assessment under motion, sensor fusion, abstention, and participant-disjoint validation. Nothing here estimates BP.
