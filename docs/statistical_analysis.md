@@ -17,7 +17,7 @@
   | H3 | 5.2 × 10⁻⁴ |
 
   The H2 and H3 p-values refer to their first criterion.
-- **H4 understatement:** (3.03 − 1.94) / 3.03 = 36 % of the participant-disjoint error. Equivalently, the honest error is 57 % higher than the random-window figure.
+- **H4 understatement:** (3.03 − 1.94) / 3.03 = 36 % of the participant-disjoint error. Equivalently, the participant-disjoint error is 57 % higher than the random-window figure.
 - **Robustness:**
   - **Training seeds:** three CNN training seeds, 0–2 (`results/robustness/phase_a_*`). These test robustness to training randomness only, not new participants.
   - **Quality estimators:** a quality-estimator comparison for selective prediction (`phase_b_*`, `phase_c_*`). It is secondary and uncorrected across estimators.

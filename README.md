@@ -6,21 +6,16 @@
 
 ## Abstract
 
-Wearable photoplethysmography (PPG) is easy to wear but its accuracy depends on signal quality, motion and on how a model is evaluated. Using the public **Multi-site PPG** dataset (20 participants, 692,577 eight-second earring windows, ECG-derived reference heart rate), this study pre-registered and tested four hypotheses about making wearable heart-rate (HR) estimation *reliable*, with every participant held out from training and all inference done at the participant level.
+Wearable photoplethysmography (PPG) is easy to wear but its accuracy depends on signal quality, motion and on how a model is evaluated. Using the public **Multi-site PPG** dataset (20 participants, 692,577 eight-second earring windows, ECG-derived reference heart rate), this study specified and evaluated four hypotheses about making wearable heart-rate (HR) estimation *reliable*, with every participant held out from training and all inference done at the participant level.
 
 - **H1 — Signal quality predicts error (supported).** A label-free composite signal-quality index (SQI) was negatively correlated with HR error in **20/20 participants** (mean per-participant Spearman ρ = **−0.26**, 95 % CI −0.30 to −0.22; Holm p = 9.5 × 10⁻⁶). Low-quality windows had **+1.78 bpm** higher error than high-quality windows (CI 0.72–2.96).
 - **H2 — Accelerometer fusion improves HR (overall improvement supported).** A two-branch PPG + accelerometer CNN reduced participant error from **2.63 to 2.37 bpm** (−0.26 bpm, −10 %; CI −0.45 to −0.12; **19/20 participants improved**; Holm p = 1.9 × 10⁻⁴). The gain appeared in every motion tercile, but was not larger at high motion, so the "especially under motion" part of the hypothesis was not supported. Across three training seeds the mean gain was 0.18 bpm (CI 0.07–0.33).
 - **H3 — Quality-aware rejection improves the estimates that are reported (retained-error criterion supported).** Abstaining on the lowest-quality ~25 % of windows (thresholds fixed on validation participants) lowered retained-window error for every model: classical **3.03 → 2.39 bpm**, PPG CNN **2.63 → 2.12 bpm**, fused CNN **2.37 → 1.92 bpm** at 75 % coverage (classical paired Δ −0.64 bpm, CI −1.05 to −0.29, 19/20). The second pre-registered criterion — area under the risk–coverage curve lower than random rejection with a CI excluding zero — was not met.
-- **H4 — Honest evaluation matters (supported).** The same model scored **1.94 bpm** under a random-window split but **3.03 bpm** on unseen participants (+1.10 bpm, CI 0.42–1.93; 19/20 participants): random-window evaluation understated error by **36 %**.
+- **H4 — Participant-independent evaluation exposes higher estimation error (supported).** The same model scored **1.94 bpm** under a random-window split but **3.03 bpm** on unseen participants (+1.10 bpm, CI 0.42–1.93; 19/20 participants): random-window evaluation understated error by **36 %**.
 
-**Central contribution:** signal quality is not just a description of PPG — it tells the system *when a physiological estimate can be trusted*, so a wearable can withhold unreliable readings instead of reporting them confidently.
+These results examine the relationship between PPG signal quality and heart-rate estimation error, and evaluate whether quality-based rejection can reduce error among retained predictions. This repository estimates heart rate only; it does not estimate blood pressure.
 
-## Why this matters for wearable earlobe sensing
-
-The data come from an **earring-form PPG device** (Multi-site PPG, co-authored by Prof. Qiuyue Xue's group; earlobe PPG design in *PPG Earring*, CHI 2025). The project builds skills that transfer to earlobe-cuff blood-pressure research — optical signal processing, quality assessment under motion, multimodal fusion, reliability-aware estimation, and participant-independent validation.
-**This repository estimates heart rate only. It does not estimate blood pressure and does not validate any earlobe-cuff device.**
-
-## Research questions (pre-registered 2026-11-02, before any model saw real data)
+## Research questions and hypotheses
 
 | ID | Hypothesis | Verdict |
 |---|---|---|
@@ -87,7 +82,7 @@ tests/          44 unit and integrity tests (signal processing, SQIs, splits, me
 results/source/ verified result files from the original runs; summary_tables/ derived tables; robustness/ seed and SQI studies
 figures/        h1–h4, overview, robustness
 docs/           research overview, hypotheses + registry, methodology, dataset & ethics, statistics, limitations, reproducibility
-reports/        final_research_report.md, cv_pointers_qiuyue_xue.md
+reports/        final_research_report.md
 
 ```
 
@@ -122,4 +117,4 @@ See [`CITATION.cff`](CITATION.cff). Please also cite the Multi-site PPG dataset 
 
 ## Acknowledgements
 
-Data: Multi-site PPG dataset by J. Shao, J. Ye, S. Liu, Z. Englhardt, G. Narayanswamy, V. Iyer and Q. Xue. Code licence: MIT (this repository); the dataset keeps its own licence.
+Data: this study uses the publicly available [Multi-site PPG dataset](https://huggingface.co/datasets/snowballlab/Multisite-PPG) introduced by J. Shao, J. Ye, S. Liu, Z. Englhardt, G. Narayanswamy, V. Iyer and Q. Xue ([Shao et al., 2026, arXiv:2605.17859](https://arxiv.org/abs/2605.17859)); the research team includes Qiuyue (Shirley) Xue of Snowball Lab, Purdue University. The earring device is described in Xue et al., *PPG Earring*, CHI 2025. This repository is an independent analysis of the public dataset; it was not supervised by, conducted in collaboration with, or endorsed by the dataset authors or Snowball Lab. Code licence: MIT (this repository); the dataset keeps its own licence.

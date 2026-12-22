@@ -7,6 +7,6 @@ __pycache__/
 *.parquet
 *.pt
 *.ckpt
-data/
+/data/
 .venv/
 .env
