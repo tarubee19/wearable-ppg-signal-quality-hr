@@ -127,7 +127,7 @@ def h4():
     for p, r in Dp.iterrows():
         ax[1].plot([0, 1], [r.random_window, r.subject_wise], "-o", ms=3, alpha=.7, color="#c0392b" if r.subject_wise > r.random_window else "#27ae60")
     ax[1].set_xticks([0, 1], ["random-window", "participant-disjoint"]); ax[1].set_ylabel("participant MAE (bpm)")
-    ax[1].set_title(f"{h['paired_dMAE_cv_minus_leak']['n_a_higher']}/20 participants worse under honest evaluation")
+    ax[1].set_title(f"{h['paired_dMAE_cv_minus_leak']['n_a_higher']}/20 participants worse under participant-independent evaluation")
     fig.tight_layout(); fig.savefig(F / "h4/h4_evaluation_protocol.png", dpi=150); plt.close(fig)
     pd.DataFrame([{"random_window_MAE": vals[0]["mean"], "rw_ci": f"{vals[0]['ci_low']:.2f}-{vals[0]['ci_high']:.2f}", "subject_wise_MAE": vals[1]["mean"],
                    "sw_ci": f"{vals[1]['ci_low']:.2f}-{vals[1]['ci_high']:.2f}", **{f"diff_{k}": h['paired_dMAE_cv_minus_leak'][k] for k in ("mean", "ci_low", "ci_high", "n_a_higher", "wilcoxon_p")},

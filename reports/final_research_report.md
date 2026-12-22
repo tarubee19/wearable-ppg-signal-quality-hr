@@ -20,7 +20,7 @@ Together, these results show a reliability-aware estimation strategy: estimate, 
 
 ## 1. Introduction and motivation
 
-Wearable optical sensing at the earlobe is attractive: the site is well perfused, mechanically stable and socially acceptable. Real-world PPG is still corrupted by motion, poor contact and ambient light. A useful wearable therefore needs more than an estimator. It needs to know when its estimate is reliable, to use complementary sensors to stay accurate during motion, and to be evaluated in a way that predicts performance for a new user.
+Real-world PPG is corrupted by motion, poor contact and ambient light. A useful wearable therefore needs more than an estimator. It needs to know when its estimate is reliable, to use complementary sensors to stay accurate during motion, and to be evaluated in a way that predicts performance for a new user.
 
 This study asks these questions for heart rate on an earring PPG device. Heart rate has a dense, objective reference (chest ECG) in public earlobe data. **This study estimates heart rate only**.
 
@@ -55,7 +55,7 @@ All counts matched the dataset paper exactly. Preprocessing ran per window: line
   The **composite SQI** is the equal-weight mean of the z-scores of SNR, template correlation, IBI plausibility and spectral concentration. Its z-statistics are learned from training participants in each fold.
 - **Validation:** participant-disjoint 5-fold CV (seed 0), with 3 validation participants inside each training pool. Every participant is tested once and never trained on.
 - **Statistics:** per-participant MAE; 10,000-resample participant bootstrap CIs (of the mean); Wilcoxon signed-rank; Holm correction over the registered confirmatory tests.
-- **Pre-registration:** hypotheses were registered on 2026-11-02, before any model was evaluated on real data. Amendments (H2 primary pair; H3 validation thresholds) were logged before the corresponding results were computed.
+- **Pre-registration:** hypotheses were registered on 2026-11-02, before any model was evaluated on real data. Amendments (H2 primary pair; H3 validation thresholds) are listed in the registry. The H3 amendment was recorded before any H3 result. The H2 amendment was recorded after the overall CNN ΔMAE had been seen and before the motion-stratified result, as stated in the amendment table. The registration is a dated record in this repository, not an independent registry entry.
 
 ## 4. Results
 
@@ -70,7 +70,7 @@ All counts matched the dataset paper exactly. Preprocessing ran per window: line
 | Random forest, PPG features | 2.68 | 2.05–3.40 |
 | Gradient boosting (residual), PPG + ACC + SQI (primary classical) | 3.03 | 2.23–3.96 |
 
-Pooled over windows, 92.6 % of the fused CNN's estimates were within 5 bpm of ECG. Overall accuracy is in the range the dataset paper reports for the earring, so this is a credible reproduction, not a new state of the art. The contributions are H1–H4.
+Pooled over windows, 92.6 % of the fused CNN's estimates were within 5 bpm of ECG. Overall accuracy (participant-mean MAE 2.63 bpm for the PPG-only CNN and 2.37 bpm for the fused CNN) is of the same order as the earring MAE of about 2.3–2.4 bpm that the dataset paper reports for deep models. The comparison is approximate, because the evaluation protocol and window set were not verified to match the paper's, and no improvement over the paper is claimed. The contributions are H1–H4.
 
 ### H1 — Signal quality predicts HR error: **SUPPORTED**
 
@@ -149,7 +149,7 @@ On the same protocol, the earring had the highest median SNR (12.6 dB) and by fa
 
 The results support a reliability-aware view of wearable physiological estimation:
 1. **Quality as a trust signal (H1).** Label-free signal quality tracks error within every person, so a device can attach a trust score to each estimate.
-2. **Reject before you report (H3).** Gating on that score reduces the error of what is reported by about 20 % at 75 % coverage. Rejection improved accuracy more than any single model change did.
+2. **Quality-aware rejection (H3).** Gating on that score reduces the error of what is reported by about 20 % at 75 % coverage. This is the error among the reported windows only (retained-window error was 0.45–0.64 bpm lower than full-coverage error across the three models); it is not directly comparable with full-coverage differences between models, such as the fusion gain of 0.26 bpm in seed 0.
 3. **Fusion (H2).** Multimodal fusion adds a further, smaller and seed-dependent improvement.
 4. **Participant-independent evaluation (H4).** All of this must be validated on unseen people, because random-window evaluation would have reported 36 % less error.
 
